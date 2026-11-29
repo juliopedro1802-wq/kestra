@@ -117,7 +117,7 @@ dependencies {
         api 'com.mysql:mysql-connector-j:9.4.0'
         api 'org.postgresql:postgresql:42.7.7'
         api 'com.github.docker-java:docker-java:3.6.0'
-        api 'com.github.docker-java:docker-java-transport-httpclient5:3.6.0'
+        api 'com.github.docker-java:docker-java-transport-httpclient5:3.7.1'
         api (group: 'org.opensearch.client', name: 'opensearch-java', version: "$opensearchVersion")
         api (group: 'org.opensearch.client', name: 'opensearch-rest-client', version: "$opensearchRestVersion")
         api (group: 'org.opensearch.client', name: 'opensearch-rest-high-level-client', version: "$opensearchRestVersion") // used by the elasticsearch plugin
