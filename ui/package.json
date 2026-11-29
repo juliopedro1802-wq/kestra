@@ -75,7 +75,7 @@
         "vue3-popper": "^1.5.0",
         "vue3-tour": "github:kestra-io/vue3-tour",
         "xss": "^1.0.15",
-        "yaml": "^2.8.1"
+        "yaml": "^2.9.1"
     },
     "devDependencies": {
         "@codecov/vite-plugin": "^1.9.1",
